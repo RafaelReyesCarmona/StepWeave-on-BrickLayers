@@ -553,7 +553,11 @@ python stepweave_bricklayers.py modelo.gcode -noLogging
 
 ### v0.2.1-WS0.1.4
 
-* Corregidos fallo que provocaba un fallo crítico dependiendo del orden de los parámetros por línea de comandos.
+* `-protectBridges` pasa a estar activado por defecto (`1`).
+* `-detectBridgeLayers` pasa a estar desactivado por defecto (`0`).
+* Cambiado el orden de evaluación de los parámetros de puentes: `-protectBridges` tiene prioridad sobre `-detectBridgeLayers`.
+* La detección de capas con puentes (`-detectBridgeLayers 1`) solo se aplica si se desactiva explícitamente `-protectBridges 0`.
+* La cabecera del G-code y la salida por consola muestran el estado de `Protect Bridges` y `Detect Bridges`.
 
 ### v0.2.1-WS0.1.3
 
