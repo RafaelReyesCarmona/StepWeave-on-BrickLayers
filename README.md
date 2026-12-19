@@ -184,7 +184,7 @@ Con la configuración por defecto, basta con laminar normalmente. El script apli
 * Correcciones de travels y retracciones necesarias para mantener la coherencia del G-code.
 * Protección de puentes: se imprimen después de los perímetros desplazados, sin omitir la capa.
 
-### Parámetros recomendados
+### Parámetros por defecto:
 
 | Parámetro              | Valor recomendado | Descripción                                     |
 | ---------------------- | ----------------- | ----------------------------------------------- |
@@ -193,7 +193,7 @@ Con la configuración por defecto, basta con laminar normalmente. El script apli
 | `-enableFloor`         | `1`               | Activa el entrelazado de superficies inferiores |
 | `-enableFloorTopLayer` | `0`               | Desactivado por defecto                         |
 | `-nozzleDiameter`      | `0.4`             | Diámetro de boquilla en mm                      |
-| `-detectBridgeLayers`  | `1`               | Detecta capas con puentes e ignora las capas    | 
+| `-protectBridges`      | `1`               | Mantiene los puentes en su capa. Protección de puentes| 
 
 ## Opciones de línea de comandos
 
