@@ -580,6 +580,11 @@ python stepweave_bricklayers.py modelo.gcode -noLogging
 
 * Los valores por defecto del código coinciden ahora con los documentados: `-protectBridges 1` y `-detectBridgeLayers 0`.
 * Corregidos los desplazamientos erráticos y las líneas extruidas en diagonal que cruzaban la pieza.
+
+  | Antes (WS0.1.4) | Después (WS0.1.5) |
+  | :---: | :---: |
+  | <img src="./img/desplazamientos.png" alt="MultiBenchy antes: líneas extruidas cruzan el hueco entre dos paredes" width=400> | <img src="./img/desplazamientos-fix.png" alt="MultiBenchy después: las líneas cruzadas ya no aparecen" width=400> |
+
 * Los travels ya no se parchean uno a uno. Un paso final (`stitch`) garantiza que cada extrusión empieza donde empezaba en el G-code original: si dos extrusiones seguían siendo consecutivas se conservan sus movimientos originales; si no, se sustituyen por un único travel directo con retracción, wipe y Z-hop.
 * Corregida la pérdida de puentes cuando una capa tenía más de uno y `-protectBridges 1`.
 * Corregidas las paredes repetidas o perdidas cuando OrcaSlicer continúa una pared interior en la capa siguiente sin repetir `;TYPE:`.
