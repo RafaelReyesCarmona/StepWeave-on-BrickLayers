@@ -46,9 +46,10 @@ En resumen, se aplica en:
 
 El resultado es una superficie con un pequeño relieve alternado que mejora la adhesión entre capas y la resistencia de fondos y tapas, de forma análoga a como *Brick Layers* mejora los perímetros.
 
-<p align0center>
-<img src="./img/Captura_StepWeave-1.png" width=400><img src="./img/Captura_StepWeave-2.png" width=400>
-</p>
+
+  | StepWeave entre capas sólidas  | StepWeave siguiente capa |
+  | :---: | :---: |
+  | <img src="./img/Captura_StepWeave-1.png" alt="Benchy: StepWeave imprimiendo una capa de relleno sólido." width=400> | <img src="./img/Captura_StepWeave-2.png" alt="Benchy: StepWeave imprimiendo la siguiente capa de relleno sólido." width=400> |
 
 ## Revolución Mecánica y Estructural en FDM
 
@@ -156,10 +157,12 @@ OrcaSlicer ejecutará el script automáticamente después de generar el G-code.
 
 ### Opciones adicionales
 
-Para que StepWeave pueda realizar el alternado de alturas de capa y crear la malla micrométrica, necesita que el patrón de relleno de las capas sólidas sea `Línea Monotóica`. Las pruebas que se han realizado para ver el comportamiento de StepWeave se ha utilizado las opciones:
+Para que StepWeave pueda realizar el alternado de alturas de capa y crear la malla micrométrica, necesita que el patrón de relleno de las capas sólidas sea `Línea Monotónica`. Las pruebas que se han realizado para ver el comportamiento de StepWeave se ha utilizado las opciones:
 
-![Configuracion-1](./img/Captura_configuracion-fuerza-1.png)
-![Configuracion-2](./img/Captura_configuracion-fuerza-2.png)
+  | Configuración Fuerza 1  | Configuración Fuerza 2 |
+  | :---: | :---: |
+  | <img src="./img/Captura_configuracion-fuerza-1.png" alt="Configuración 1" width=400> | <img src="./img/Captura_configuracion-fuerza-2.png" alt="Configuración 2" width=400> |
+
 
 ### 3. Verificar la instalación
 
