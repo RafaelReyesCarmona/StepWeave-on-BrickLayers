@@ -1,6 +1,6 @@
 # StepWeave on BrickLayers
 
-[![Version: v0.2.1\_SW0.1.4](https://img.shields.io/badge/Version-v0.2.1_SW0.1.4-blue?style=for-the-badge\&logo=v "Version: v0.2.1_SW0.1.4")]()
+[![Version: v0.2.1\_SW0.1.5](https://img.shields.io/badge/Version-v0.2.1_SW0.1.5-blue?style=for-the-badge\&logo=v "Version: v0.2.1_SW0.1.5")]()
 
 **StepWeave on BrickLayers** es un script de post-procesado de G-code para OrcaSlicer, PrusaSlicer y Bambu Studio que combina la técnica *Brick Layers* con un entrelazado alternado de las superficies sólidas (*StepWeave*), mejorando la resistencia de las piezas tanto en los bordes como en los fondos y tapas.
 
@@ -12,8 +12,8 @@
 
 ### Información
 
-* **Versión actual del script:** `v0.2.1-WS0.1.4`\
-  (`BrickLayers v0.2.1 + StepWeave 0.1.4`)
+* **Versión actual del script:** `v0.2.1-WS0.1.5`\
+  (`BrickLayers v0.2.1 + StepWeave 0.1.5`)
 * **Repositorio base:** [StepWeave-on-BrickLayers](https://github.com/RafaelReyesCarmona/StepWeave-on-BrickLayers)
 * **Proyecto original:** [BrickLayers de Geek Detour](https://github.com/GeekDetour/BrickLayers)
 
@@ -80,7 +80,7 @@ En la impresión 3D FDM tradicional, las capas se depositan sobre planos complet
 
 ***
 
-# Sobre esta versión: BrickLayer v0.2.1 + StepWeave 0.1.4 (La Combinación Perfecta)
+# Sobre esta versión: BrickLayer v0.2.1 + StepWeave 0.1.5 (La Combinación Perfecta)
 
 La técnica **BrickLayers** (o paredes entrelazadas) altera la altura Z de los perímetros de forma alterada y escalonada (como el trabado de los ladrillos
 de una pared), con lo que se evita planos de ruptura en las paredes y bordes de las piezas impresas en FDM.
@@ -132,26 +132,26 @@ OrcaSlicer ejecutará el script automáticamente después de generar el G-code.
 ---
 * Normal Python (CPython):
 >[!TIP]
->  "C:\Archivos de programa\Python\Python313\python.exe" "C:\Users\TuUsuario\Documents\StepWeave\stepweave_bricklayers.py" -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  "C:\Archivos de programa\Python\Python313\python.exe" "C:\Users\TuUsuario\Documents\StepWeave\stepweave_bricklayers.py" -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 * PYPY3:
 >[!TIP]
->  "C:\3DPrinting\pypy3.11-v7.3.19-win64\pypy3.exe" "C:\Users\TuUsuario\Documents\StepWeave\stepweave_bricklayers.py" -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  "C:\3DPrinting\pypy3.11-v7.3.19-win64\pypy3.exe" "C:\Users\TuUsuario\Documents\StepWeave\stepweave_bricklayers.py" -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 ---
 
 ### **Mac/Linux 🍏 🐧**
 ---
 * CPython (installed globally):
 >[!TIP]
->  /usr/local/bin/python3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  /usr/local/bin/python3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 * CPython (installed locally):
 >[!TIP]
->  /Users/YourName/.pyenv/shims/python3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  /Users/YourName/.pyenv/shims/python3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 * PyPy3 (installed globally):
 >[!TIP]
->  /usr/local/bin/pypy3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  /usr/local/bin/pypy3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 * PyPy3 (installed locally):
 >[!TIP]
->  /Users/YourName/.pyenv/versions/pypy3/bin/pypy3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -detectBridgeLayers 1;
+>  /Users/YourName/.pyenv/versions/pypy3/bin/pypy3 /Volumes/3DPrinting/Scripts/stepweave_bricklayers.py -startAtLayer 3 -extrusionMultiplier 1.05 -enabled 1 -enableFloor 1 -nozzleDiameter 0.4 -protectBridges 1;
 ---
 
 ### Opciones adicionales
@@ -167,11 +167,11 @@ Lamina una pieza pequeña y comprueba que el G-code generado contiene comentario
 
 ```text
 ; BRICK: Surface Travel
-; BRICK: Surface Return to Layer Z
-; BRICK: Calculated to next coordinate
+; BRICK: Travel
+; BRICK: Z-Hop Up
 ```
 
-Si aparecen esos comentarios, el script se está ejecutando correctamente. Tambien puedes ver el resultado en el visor de OrcaSlicer, verás líneas entrelazadas a diferentes alturas. Si no puedes ver el resultado puedes utilizar *`BrickLayers-Web`* que genera una vista previa del laminado con BrickLayers (este proyecto no tiene StepWeave incluido).
+Si aparecen esos comentarios, el script se está ejecutando correctamente. (`Surface Travel` solo aparece si hay superficies StepWeave). La lista completa está en [Comentarios `BRICK:` del G-code](#comentarios-brick-del-g-code). Tambien puedes ver el resultado en el visor de OrcaSlicer, verás líneas entrelazadas a diferentes alturas. Si no puedes ver el resultado puedes utilizar *`BrickLayers-Web`* que genera una vista previa del laminado con BrickLayers (este proyecto no tiene StepWeave incluido).
 
 
 ## Uso básico
@@ -284,7 +284,7 @@ usage: stepweave_bricklayers.py [-h] [-v] [-outputFile OUTPUTFILE] [-outputFileP
                                 [-noLogging]
                                 input_file
 
-BrickLayers by Geek Detour + StepWeave by recaf  (v0.2.1-WS0.1.4)
+BrickLayers by Geek Detour + StepWeave by recaf  (v0.2.1-WS0.1.5)
 Post-process GCode for Slicers.
 https://github.com/RafaelReyesCarmona/StepWeave-on-BrickLayers/
 
@@ -435,9 +435,34 @@ A partir de esa información, el script:
 2. Agrupa los bucles concéntricos y no concéntricos.
 3. Difiere selectivamente parte de los perímetros internos a la capa siguiente.
 4. Recalcula la extrusión de las líneas movidas.
-5. Reconstruye los travels necesarios para mantener la continuidad del recorrido.
-6. Detecta superficies sólidas elegibles y aplica el entrelazado StepWeave.
-7. Restaura el modo de extrusión y la posición del extrusor al final de cada superficie.
+5. Retiene los puentes (`-protectBridges 1`) y los escribe después de los perímetros desplazados.
+6. Detecta superficies sólidas elegibles y asigna a sus líneas la altura alternada de StepWeave.
+7. Conecta todas las extrusiones en un paso final (`stitch`), que escribe los travels, las retracciones y los cambios de Z.
+
+### Cómo se generan los travels
+
+Los pasos anteriores solo deciden qué se extruye, en qué orden y a qué altura. El paso `stitch` retiene todo lo que hay entre dos extrusiones hasta conocer la siguiente, y entonces:
+
+* Si las dos extrusiones también eran consecutivas en el G-code original, conserva sus movimientos originales (y añade el cambio de Z de StepWeave si hace falta).
+* Si no lo eran, descarta esos movimientos y escribe un único travel directo. A partir de 1,5 mm lleva retracción, wipe y Z-hop. Los comentarios y los comandos se conservan.
+* Si entre ambas hay comandos que detienen o aparcan la impresora (`G4`, `M400`, `M600`...), conserva la secuencia original y después vuelve al punto correcto.
+
+### Comentarios `BRICK:` del G-code
+
+| Comentario | Significado |
+| --- | --- |
+| `BRICK: Surface Travel` | Travel original entre líneas de una superficie StepWeave, con la nueva Z añadida |
+| `BRICK: Travel (no-retraction)` | Travel de menos de 1,5 mm, o solo un cambio de Z |
+| `BRICK: Retraction` | Retracción antes de un travel largo |
+| `BRICK: Wipe` | Limpieza sobre la última línea extruida mientras se retrae |
+| `BRICK: Z-Hop Up` | Subida antes de un travel largo |
+| `BRICK: Travel` | Travel largo, incluidos los que van a un puente o vuelven de él |
+| `BRICK: Z-Hop Down` | Bajada a la altura de la siguiente extrusión |
+| `BRICK: Unretract` | Recuperación del filamento retraído |
+| `BRICK: Feed Rate` | Restaura la velocidad de la siguiente extrusión |
+| `BRICK: Change to Relative Extrusion` | Solo con extrusión absoluta: cambio a `M83` |
+| `BRICK: Return to Absolute Extrusion` | Solo con extrusión absoluta: vuelta a `M82` |
+| `BRICK: Resets the Extruder absolute position` | Solo con extrusión absoluta: restaura E con `G92` |
 
 ## Superficies StepWeave
 
@@ -533,7 +558,7 @@ El script no admite G-code binario. En el slicer, desactiva la opción de genera
 
 Por defecto, el script genera un archivo de registro junto al script:
 ```text
-stepweavebricklayerslog.txt
+stepweave_bricklayers_log.txt
 ```
 
 Este archivo puede ayudar a diagnosticar problemas de:
@@ -550,6 +575,30 @@ python stepweave_bricklayers.py modelo.gcode -noLogging
 ```
 
 ## Registro de cambios
+
+### v0.2.1-WS0.1.5
+
+* Los valores por defecto del código coinciden ahora con los documentados: `-protectBridges 1` y `-detectBridgeLayers 0`.
+* Corregidos los desplazamientos erráticos y las líneas extruidas en diagonal que cruzaban la pieza.
+* Los travels ya no se parchean uno a uno. Un paso final (`stitch`) garantiza que cada extrusión empieza donde empezaba en el G-code original: si dos extrusiones seguían siendo consecutivas se conservan sus movimientos originales; si no, se sustituyen por un único travel directo con retracción, wipe y Z-hop.
+* Corregida la pérdida de puentes cuando una capa tenía más de uno y `-protectBridges 1`.
+* Corregidas las paredes repetidas o perdidas cuando OrcaSlicer continúa una pared interior en la capa siguiente sin repetir `;TYPE:`.
+* Corregidas las paredes interiores seguidas directamente de relleno sólido o de un puente, que no se procesaban.
+* Se conservan los comandos (ventilador, `EXCLUDE_OBJECT`, `M624`/`M625`) situados entre paredes interiores o dentro de superficies StepWeave.
+* La retracción y las velocidades de los travels generados se toman de los movimientos del propio G-code.
+* Comentarios `BRICK:` que ya no se generan, y lo que aparece en su lugar:
+
+| Antes | Ahora |
+| --- | --- |
+| `Surface Return to Layer Z` | `Travel (no-retraction)` o `Z-Hop Down` |
+| `Calculated to next coordinate` | `Travel` o `Travel (no-retraction)`, solo si hace falta |
+| `Travel to Bridge Start`, `Travel after Bridge Capture` | `Travel` o `Travel (no-retraction)` |
+| `Travel Fix Up`, `Target Position` | `Z-Hop Up`, `Travel` y `Z-Hop Down` |
+| `Surface Feed Rate`, `FeedRate`, `Feed Rate (no wipe)` | `Feed Rate` |
+| `Surface Interleaving - Relative Extrusion` / `- Absolute Extrusion` | `Change to Relative Extrusion` / `Return to Absolute Extrusion` |
+| `Restore Absolute Extruder Position` | `Resets the Extruder absolute position` |
+
+* Eliminados del registro los mensajes de diagnóstico `DBG BRIDGE ...`.
 
 ### v0.2.1-WS0.1.4
 
